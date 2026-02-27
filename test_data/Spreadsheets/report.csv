@@ -1,0 +1,9 @@
+File Name,Category,Original Path,New Path,File Size (KB),Date Modified
+archive.zip,Archives,test_data\archive.zip,test_data\Archives\archive.zip,0.0,2026-02-27 13:47:28
+audio.mp3,Audio,test_data\audio.mp3,test_data\Audio\audio.mp3,0.0,2026-02-27 13:47:28
+doc.pdf,Documents,test_data\doc.pdf,test_data\Documents\doc.pdf,0.0,2026-02-27 13:47:28
+image.jpg,Images,test_data\image.jpg,test_data\Images\image.jpg,0.0,2026-02-27 13:47:28
+script.py,Code,test_data\script.py,test_data\Code\script.py,0.0,2026-02-27 13:47:28
+sheet.xlsx,Spreadsheets,test_data\sheet.xlsx,test_data\Spreadsheets\sheet.xlsx,0.0,2026-02-27 13:47:28
+unknown.bin,Others,test_data\unknown.bin,test_data\Others\unknown.bin,0.0,2026-02-27 13:47:28
+video.mp4,Videos,test_data\video.mp4,test_data\Videos\video.mp4,0.0,2026-02-27 13:47:28
